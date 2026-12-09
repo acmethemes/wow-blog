@@ -80,6 +80,11 @@ jobs:
               exit 1
             fi
           done
+          STYLE_VERSION=$(awk 'BEGIN{p=0} /^\*\//{exit} /^Version:/{v=$2; gsub(/[[:space:]]/,"",v); print v; exit}' "$DEPLOY_DIR/style.css")
+          if [[ "$STYLE_VERSION" != "$V" ]]; then
+            echo "✗ style.css Version='$STYLE_VERSION' does not match tag VERSION='$VERSION'"
+            exit 1
+          fi
           echo "✓ All preflight checks passed"
 
       - name: Deploy to WordPress.org SVN
