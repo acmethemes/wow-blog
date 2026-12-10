@@ -2,13 +2,13 @@
 
 **Contributors:** acmethemes  
 **Requires at least:** 6.6  
-**Tested up to:** 7.0  
+**Tested up to:** 7.2  
 **Requires PHP:** 7.4  
-**Stable tag:** 2.0.0  
+**Stable tag:** 2.0.1  
 **License:** GPLv2 or later  
 **License URI:** https://www.gnu.org/licenses/gpl-2.0.html  
 
-![WordPress](https://img.shields.io/badge/WordPress-7.0%20tested-0073aa)
+![WordPress](https://img.shields.io/badge/WordPress-7.2%20tested-0073aa)
 
 > ![WOW Blog](screenshot.jpg)
 

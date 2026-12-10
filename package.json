@@ -1,6 +1,6 @@
 {
 	"name": "wow-blog",
-	"version": "2.0.0",
+	"version": "2.0.1",
 	"scripts": {
 		"makepot": "wp i18n make-pot . languages/wow-blog.pot --skip-js --exclude=node_modules,deploy",
 		"deploy": "npm-run-all makepot deploy:bundle",

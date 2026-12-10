@@ -1,4 +1,7 @@
-== Change log ==
+== Changelog ==
+
+= 2.0.1 - Dec 09 2026 =
+* Updated: WordPress 7.2 compatibility
 
 = 2.0.0 - Jul 16 2026 =
 * Updated: WordPress 7.0 compatibility

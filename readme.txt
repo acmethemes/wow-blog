@@ -3,9 +3,9 @@
 Contributors: acmethemes
 Tags:         one-column, two-columns, three-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-menu, featured-images, footer-widgets, full-width-template, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready, blog, news, portfolio
 Requires at least: 6.6
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,7 +36,10 @@ The exceptions to license are as follows:
 * https://pxhere.com/en/photo/973332 CC0 Public Domain
 * https://pxhere.com/en/photo/1456589 CC0 Public Domain
 
-== Change log ==
+== Changelog ==
+
+= 2.0.1 - Dec 09 2026 =
+* Updated: WordPress 7.2 compatibility
 
 = 2.0.0 - Jul 14 2026 =
 * Updated: WordPress 7.0 compatibility
